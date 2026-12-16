@@ -1,0 +1,232 @@
+{
+  "preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": {
+    "title": "Giả thuyết Beal và các số nguyên tố bậc ba",
+    "summary": "Bản thảo tuyên bố: nếu xⁱ + yʲ = zᵏ với x, y, z nguyên dương, i,j,k ≥ 3 thì tồn tại số nguyên tố đồng thời chia hết ba cơ số. Trường hợp số mũ bằng nhau cho một chứng minh khác của định lý Fermat lớn (chia nghiệm cho ước chung lớn nhất để thu được bộ nguyên tố cùng nhau). Bài còn tuyên bố giải phương trình Nagell–Ljunggren dương và Catalan hữu tỉ có dấu (9 − 8 = 1, hoán đổi hai vế tổng). Lean ghi nhận đúng hai kết quả Beal và Fermat, theo chứng minh khác PDF; không suy rộng chứng nhận này sang các hệ quả còn lại.",
+    "application": "Thuật toán: bộ lọc gcd cho tìm nghiệm Diophantine, kiểm chứng bằng số nguyên chính xác và Lean. Bảo mật: kiểm tra ràng buộc đại số trong giao thức, không đồng nghĩa RSA/ECC bị phá. LLM: đánh giá năng lực suy luận có chứng chỉ. GIS/tài chính: chưa có ứng dụng trực tiếp; chỉ nghiên cứu công cụ kiểm chứng ràng buộc nguyên."
+  },
+  "preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf": {
+    "title": "Giả thuyết Erdős–Mollin–Walsh và khoảng cách giữa các số mạnh",
+    "summary": "Một số nguyên dương gọi là mạnh nếu mọi thừa số nguyên tố xuất hiện với số mũ ít nhất 2. Công trình tuyên bố không có ba số mạnh liên tiếp; rộng hơn, cấp số cộng n−d, n, n+d gồm số mạnh phải có d ≥ 3 và d > n^(1−3/√10)/52. Các trường hợp d=1,2 dùng tìm kiếm hỗ trợ máy tính.",
+    "application": "Tạo dữ liệu chuẩn cho bộ giải số nguyên và kiểm tra chứng chỉ tìm kiếm lưới ideal. Không suy ra thuật toán phân tích thừa số nhanh; cần tái lập phần tính toán."
+  },
+  "preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf": {
+    "title": "So sánh adelic đồng thời và hình học tensor số học",
+    "summary": "Bản thảo so sánh giá trị hình học và địa phương của tensor khác không với hệ số nguyên đại số; xây dựng một hàm hình học chung và phân phối đo theo từng số nguyên tố, kiểm soát tổng hao hụt kỳ vọng qua chuẩn Frobenius logarit.",
+    "application": "Nghiên cứu phân bổ sai số trong tensor chính xác và modular; có thể thử mô hình chi phí truyền dữ liệu tensor trên đồ thị cảm biến GIS, nhưng định lý không trực tiếp chứng minh độ chính xác mô hình AI."
+  },
+  "preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf": {
+    "title": "Bất đẳng thức độ cao phổ tuyệt đối trên đường thẳng xạ ảnh",
+    "summary": "Công trình giới hạn độ gần của các điểm đại số đối với đích hữu tỉ tại nhiều địa điểm hữu hạn; dưới điều kiện cân bằng, dùng độ cao tuyệt đối và một dạng toàn phương tường minh không có sai số phụ thuộc bậc đại số.",
+    "application": "Nghiên cứu giới hạn xấp xỉ số, xác thực phép tính modular nhiều độ chính xác; chưa có bằng chứng tăng tốc mã hóa hay tính toán tài chính thực tế."
+  },
+  "preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf": {
+    "title": "Giả thuyết thời gian mũ (ETH) là sai",
+    "summary": "Bản thảo đưa ra thuật toán tất định đếm chính xác nghiệm k-CNF (k cố định) với không gian đa thức và thời gian (n+m)^Oₖ(1) · 2^[n/(log n)^(1/2+o(1))]. Nếu hợp lệ, bác bỏ ETH cho 3-SAT. Đây vẫn là thời gian dưới mũ, không phải đa thức, và không tự động kéo theo P=NP.",
+    "application": "Thử nghiệm SAT cho lập lịch, kiểm chứng compiler, định tuyến và tối ưu GIS. Bảo mật: đánh giá lại các giả định độ phức tạp theo mô hình cụ thể, không kết luận phá mật mã hiện hành."
+  },
+  "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf": {
+    "title": "Hình học Euclid trong phổ tiệm cận của tensor",
+    "summary": "Đặt các chỉ số tensor tại các điểm trong không gian Hilbert và định nghĩa chi phí đại số có tính tương thích với tổng trực tiếp, tích tensor và ánh xạ tuyến tính địa phương. Một bit chia sẻ tại các điểm có chi phí gắn với chiều rộng trung bình của bao lồi.",
+    "application": "Thiết kế lịch contraction tensor và phân hoạch mạng GNN theo vị trí; thử trên CPU/ESP32-S3 với thời gian, bộ nhớ và số byte truyền thực tế."
+  },
+  "preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf": {
+    "title": "Đường đi, cây và lưới phân tách phân cấp Valiant",
+    "summary": "Bản thảo tuyên bố VP ≠ VNP trên mọi trường; hàm tổng trạng thái trên lưới n×n có cận dưới mạch số học siêu đa thức. Cấu trúc đường đi và cây cho các phân tách mô hình tính toán khác.",
+    "application": "Đánh giá độ khó của contraction trên bản đồ lưới, đồ thị cây và mạng đường; VP/VNP không đồng nhất P/NP."
+  },
+  "preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf": {
+    "title": "Cận dưới mạch cho chu trình Hamilton và permanent",
+    "summary": "Chứng minh được tuyên bố cho đa thức chu trình Hamilton trên mọi trường và permanent ngoài đặc số 2: cận dưới dạng exp(c(log N)²/(log log N)²) đối với kích thước mạch số học.",
+    "application": "Định hướng chọn heuristic, phân rã cấu trúc và benchmark cho bài toán đường đi; không biến cận dưới số học này thành cận thời gian cho mọi thuật toán TSP."
+  },
+  "preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf": {
+    "title": "Số mũ logarit của biến đổi Fourier hữu hạn",
+    "summary": "Công trình tuyên bố chi phí cổng tuyến tính nhị phân của biến đổi Fourier abel hữu hạn cấp N là N(log N)^(1/2+o(1)), trong trường có N khả nghịch và đủ căn đơn vị.",
+    "application": "Thử FFT ảnh viễn thám, âm thanh ELINA/BilaVoice và lọc phổ GIS. Đo độ chính xác số, hằng số, cache và năng lượng; cận mạch chính xác không phải tốc độ FFT dấu phẩy động."
+  },
+  "preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf": {
+    "title": "Số mũ logarit của phép nhân số nguyên trên băng",
+    "summary": "Bản thảo tuyên bố một máy Turing nhiều băng tất định nhân hai số n bit trong n(1+log n)^(1/2+o(1)) thời gian, dùng O(n) ô. Cận dưới tương ứng phụ thuộc Weak ETH theo số biến.",
+    "application": "Thử nghiệm phép nhân số lớn cho số học đa chính xác, blockchain testnet và thư viện C/C++; không suy ra tốc độ thực tế hay phá RSA từ cận tiệm cận."
+  },
+  "preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf": {
+    "title": "Số mũ phép nhân ma trận là 9/4",
+    "summary": "Bản thảo tuyên bố ω=9/4 trên mọi trường, gồm cận dưới n^(9/4)/2 cho cổng nhân/chia trong mô hình mạch số học hình thức và cận trên đã có.",
+    "application": "Ưu tiên benchmark matmul cho LLM, JEPA, GNN và TritCore: so sánh BLAS/BitNet với độ chính xác, kích thước, độ trễ, băng thông. Không lấy exponent làm tốc độ token/s."
+  },
+  "preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf": {
+    "title": "Cận mũ cho họ tập hợp hoa hướng dương",
+    "summary": "Tuyên bố với r ≥ 3 cố định, một họ quá Bᵣᵏ tập phân biệt có tối đa k phần tử phải chứa r tập có cùng giao đôi, như giả thuyết Erdős–Rado.",
+    "application": "Nghiên cứu rút gọn họ ràng buộc, lập chỉ mục tổ hợp và lấy mẫu láng giềng; cần thuật toán xây dựng và đánh giá dữ liệu."
+  },
+  "preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf": {
+    "title": "Quy hoạch tuyến tính thời gian đa thức mạnh",
+    "summary": "Tuyên bố thuật toán tất định giải LP hệ số thực tùy ý với số bước đa thức theo số biến và ràng buộc; với dữ liệu hữu tỉ, độ dài bit trung gian đa thức theo đầu vào. Đây là trả lời bài toán thứ 9 của Smale; mở rộng được nêu cho QP lồi và trò chơi mean-payoff.",
+    "application": "Ứng dụng tiềm năng cao: phân bổ nguồn lực, luồng mạng, vận tải GIS, tối ưu danh mục dưới ràng buộc tuyến tính, lịch tính toán AI. So sánh HiGHS/interior-point về residual, primal-dual gap, thời gian và bộ nhớ; không dự báo lợi nhuận."
+  },
+  "preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf": {
+    "title": "Đường kính đồ thị siêu đa thức của đa diện đơn",
+    "summary": "Tuyên bố tồn tại đa diện hữu tỉ đơn bị chặn với n mặt và đường kính đồ thị vượt mọi lũy thừa cố định của n, bác bỏ Hirsch dạng đa thức. Có mở rộng cho phép đi qua các mặt có chiều bị giới hạn.",
+    "application": "Giải thích vì sao một số chiến lược pivot biên đa diện có thể gặp đường đi dài; nghiên cứu solver thay thế. Không đồng nghĩa mọi LP phải giải siêu đa thức."
+  },
+  "preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+    "title": "Mặt cầu 4 chiều ngoại lai phát hiện bằng đồng điều Khovanov",
+    "summary": "Bản thảo tuyên bố phản ví dụ Poincaré trơn 4 chiều: xây dựng đa tạp đồng luân mặt cầu 4 nhưng khác cấu trúc trơn, có cản trở trong phân rã handle từ module skein Khovanov.",
+    "application": "Tô pô tính toán, phân biệt bất biến tô pô và hình học trơn; không suy ra thuật toán GIS 4D nhanh hơn."
+  },
+  "preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf": {
+    "title": "Phép dán, toán tử quét và bề rộng skein trong bốn chiều",
+    "summary": "Xây dựng lý thuyết dán dẫn xuất cho module skein lasagna có khung; suy ra cản trở cấu trúc handle của mặt cầu đồng luân 4 chiều trong điều kiện xác định.",
+    "application": "Thử biểu diễn bất biến và chứng chỉ cho mesh/đa tạp, nghiên cứu lý thuyết TDA; chưa có pipeline GIS ứng dụng."
+  },
+  "preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf": {
+    "title": "Mặt cầu 2 thắt nút trơn với nhóm nút cyclic vô hạn",
+    "summary": "Tuyên bố xây dựng mặt cầu trong S⁴ chuẩn, không thắt nút theo nghĩa tô pô nhưng thắt nút theo nghĩa trơn và không chặn một cầu 3 trơn.",
+    "application": "Nghiên cứu mô hình cấu trúc hình học nhiều chiều và các bất biến, không đồng nhất với phát hiện đường giao trên bản đồ."
+  },
+  "preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf": {
+    "title": "Bậc monopole đa thức và vô hạn mặt cầu 4 ngoại lai",
+    "summary": "Tuyên bố vô hạn cấu trúc trơn đôi một không vi phôi trên S⁴ thông qua bất biến monopole phi abel có tính đa thức theo phép tổng liên thông.",
+    "application": "Nghiên cứu bất biến hình học, nghiệm PDE và kiểm tra cấu trúc trơn. Chưa có lợi ích trực tiếp cho triển khai."
+  },
+  "preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf": {
+    "title": "Bất biến Yamabe chính xác của một mặt cầu 4 ngoại lai",
+    "summary": "Tuyên bố mặt cầu đồng luân 4 trơn có bất biến Yamabe −8√2π, không đạt được bởi lớp conformal nào; dấu của bất biến phân biệt với mặt cầu chuẩn.",
+    "application": "Nghiên cứu biến phân độ cong, tối ưu metric và đối chiếu mô phỏng manifold."
+  },
+  "preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf": {
+    "title": "Monoid tổng liên thông của các mặt cầu đồng luân 4 trơn",
+    "summary": "Tuyên bố monoid chứa monoid con cyclic tự do và không hữu hạn sinh; các lũy thừa tổng liên thông nêu trong bài đôi một không vi phôi.",
+    "application": "Mô hình hóa đại số các phép ghép hình, kiểm tra bất biến; ứng dụng GIS/AI còn xa."
+  },
+  "preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf": {
+    "title": "Hình học tensor số học",
+    "summary": "Nghiên cứu chi phí tái tạo các chỉ số chia sẻ của tensor trên các embedding trường số với xấp xỉ địa phương, gắn chi phí với hình học bao lồi của điểm đặt tensor.",
+    "application": "Thử tensor mạng chính xác và lượng tử hóa modular/base27 như đề tài; chưa chứng minh lợi thế lượng tử hóa ternary."
+  },
+  "preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf": {
+    "title": "So sánh adelic cho tensor và lọc Hodge",
+    "summary": "Tuyên bố mở rộng công thức tích sang phép so sánh đo tensor cộng tính dưới tích tensor, kiểm soát sai lệch kỳ vọng địa phương theo chuẩn hệ số.",
+    "application": "Nghiên cứu chứng chỉ sai số số học đa môi trường; không đồng nghĩa kiểm chứng tensor GPU."
+  },
+  "preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf": {
+    "title": "Monodromy và quan hệ đại số giữa các chu kỳ",
+    "summary": "Tuyên bố ràng buộc quan hệ đa thức giữa các chu kỳ của đa tạp đại số bằng quỹ đạo dưới nhóm monodromy đại số 2-adic, suy ra cận dưới bậc siêu việt.",
+    "application": "Nghiên cứu đại số tính toán và số học hình học; ứng dụng thực hành chưa xác lập."
+  },
+  "preprints/Schanuels-conjecture-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết Schanuel",
+    "summary": "Tuyên bố nếu m số phức độc lập tuyến tính trên ℚ thì trong các số đó và hàm mũ tương ứng có ít nhất m số độc lập đại số. Hệ quả nêu gồm độc lập đại số của e và π, và tính quyết định của lý thuyết bậc nhất trường mũ thực.",
+    "application": "Nghiên cứu quyết định biểu thức có hàm mũ, symbolic algebra và ràng buộc chính xác trong compiler; tính quyết định không bảo đảm thời gian khả thi."
+  },
+  "preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết Mumford–Tate cho đa tạp abel",
+    "summary": "Tuyên bố giả thuyết trên các trường số tại mọi số nguyên tố; liên hệ bậc siêu việt ma trận chu kỳ với chiều nhóm Mumford–Tate, có mở rộng 1-motive.",
+    "application": "Nghiên cứu hình học đại số và biểu diễn Galois; không suy ra điểm yếu ECC."
+  },
+  "preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf": {
+    "title": "Tính độc lập đại số của các giá trị zeta lẻ",
+    "summary": "Tuyên bố π và ζ(3), ζ(5), … độc lập đại số trên các số đại số; các giá trị zeta nhiều lớp chỉ số 2,3 tạo cơ sở như dự đoán Zagier.",
+    "application": "Kiểm chứng biểu thức hằng số và đại số biểu tượng, bài tập LLM toán học; không phải thuật toán tạo số ngẫu nhiên an toàn."
+  },
+  "preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf": {
+    "title": "Các giả thuyết Leopoldt và Gross–Kuz’min",
+    "summary": "Tuyên bố quan hệ độc lập đại số của logarit p-adic của số đại số từ độc lập tuyến tính hữu tỉ, suy ra các công thức hạng regulator.",
+    "application": "Nghiên cứu số học p-adic, trường số và tính toán chính xác; ứng dụng bảo mật cần thiết kế giao thức độc lập."
+  },
+  "preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết Schanuel p-adic",
+    "summary": "Tuyên bố phiên bản p-adic với mọi số nguyên tố trong đĩa hội tụ hàm mũ p-adic: n đầu vào độc lập tuyến tính trên ℚ cho bậc siêu việt ít nhất n khi thêm các hàm mũ.",
+    "application": "Nghiên cứu giải phương trình p-adic và kiểm tra độ chính xác modular; không suy ra hiệu năng trực tiếp."
+  },
+  "preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết abc",
+    "summary": "Tuyên bố cận tường minh cho c/rad(abc)^(1+ε) với a+b=c nguyên dương nguyên tố cùng nhau; rad chỉ lấy mỗi thừa số nguyên tố một lần. Với ε hữu tỉ dương có thể tính cận nhỏ nhất.",
+    "application": "Bộ lọc tìm nghiệm Diophantine và benchmark radical/gcd; không cung cấp thuật toán phân tích số nguyên nhanh hay hệ mã mới."
+  },
+  "preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết Vojta và Bombieri–Lang mạnh",
+    "summary": "Tuyên bố bất đẳng thức độ cao Vojta cắt ngọn hiệu dụng cho điểm bậc bị chặn, có thể tính tập ngoại lệ và hằng số; hệ quả abc hiệu dụng và các kết quả Lang.",
+    "application": "Nghiên cứu giới hạn tìm điểm hữu tỉ và bộ giải đại số chính xác; cần tái lập thuật toán tính hằng số."
+  },
+  "preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf": {
+    "title": "Zilber–Pink hiệu dụng cho đa tạp Shimura hỗn hợp",
+    "summary": "Tuyên bố phiên bản hiệu dụng của giả thuyết Pink, chặn tổng bậc của các đa tạp con tối ưu bằng hàm đệ quy theo bậc dữ liệu trong embedding xạ ảnh.",
+    "application": "Hướng hệ thống đại số hình học và kiểm chứng điều kiện ngoại lệ; còn xa ứng dụng GIS/tài chính."
+  },
+  "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf": {
+    "title": "Giả thuyết Riemann mở rộng cho hàm zeta Dedekind",
+    "summary": "Tuyên bố với mọi trường số K, mọi nghiệm không tầm thường của ζ_K(s) ở dải 0 < Re(s) < 1 đều có Re(s)=1/2. Trường hợp K=ℚ cho RH cổ điển.",
+    "application": "Nghiên cứu phân bố số nguyên tố, thuật toán số học có cận điều kiện RH và độ tin cậy tính toán. Không tự động phá RSA, dự đoán giá tài sản hay xác nhận giải Millennium."
+  },
+  "preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf": {
+    "title": "Bài toán thứ mười của Hilbert trên số hữu tỉ",
+    "summary": "Tuyên bố không tồn tại thuật toán tổng quát quyết định một đa thức hệ số nguyên, số biến tùy ý có nghiệm hữu tỉ hay không.",
+    "application": "Đặt ranh giới bộ giải đại số và AI: phải giới hạn lớp bài toán, không hứa solver vạn năng."
+  },
+  "preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf": {
+    "title": "Làm trơn địa phương cho phương trình sóng Euclid",
+    "summary": "Tuyên bố ước lượng làm trơn địa phương Sogge trong mọi chiều không gian n ≥ 2; kéo theo các hệ quả Bochner–Riesz, Kakeya và hạn chế Fourier trong phạm vi nêu bởi bản thảo.",
+    "application": "Thử nghiệm lọc phổ ảnh RS, sóng địa chấn và mô hình PDE vật lý GIS; cần phân biệt ước lượng giải tích với sơ đồ rời rạc ổn định."
+  },
+  "preprints/Planar-Graph-Metrics-Embed-into-L1-with-Constant-Distortion-September-23-2026/paper.pdf": {
+    "title": "Nhúng metric đồ thị phẳng vào L1 với méo hằng số",
+    "summary": "Tuyên bố metric đường đi ngắn nhất của đồ thị phẳng hữu hạn liên thông với trọng số dương nhúng vào L1 với độ méo được chặn bởi hằng số chung.",
+    "application": "So sánh embedding mạng đường phẳng, định tuyến và bài toán flow-cut GIS; đồ thị cầu vượt hoặc nhiều lớp có thể không phẳng."
+  },
+  "preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf": {
+    "title": "Nhúng L1 của đồ thị có treewidth bị chặn",
+    "summary": "Tuyên bố độ méo metric nhúng L1 bị chặn theo treewidth, không theo số đỉnh.",
+    "application": "Phân rã mạng hydrology, mạng giao thông và ảnh hưởng đến heuristic GNN; đo treewidth và sai lệch khoảng cách thực tế."
+  },
+  "preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf": {
+    "title": "Khử ngẫu nhiên chính xác trong không gian logarit: L=RL=BPL",
+    "summary": "Tuyên bố compiler hiệu dụng chuyển máy ngẫu nhiên thời gian đa thức, bộ nhớ logarit, lỗi một/hai phía thành decider tất định bộ nhớ logarit, với cận thời gian đa thức.",
+    "application": "Thiết kế kiểm thử xác định tái lập trong IoT và thuật toán đồ thị; không suy ra mọi thuật toán ngẫu nhiên đều có bản nhanh tương đương."
+  },
+  "preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf": {
+    "title": "Cận trên 9/4 cho số mũ nhân ma trận",
+    "summary": "Tuyên bố ω ≤ 9/4 trong mô hình phép toán số học trên trường số phức.",
+    "application": "Benchmark nhân ma trận LLM/GNN; đối chiếu 379, đánh dấu khác phạm vi cận dưới và thực thi."
+  },
+  "preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/main.pdf": {
+    "title": "Ghép cặp cực đại chính xác gần tuyến tính trên đồ thị tổng quát",
+    "summary": "Tuyên bố thuật toán ngẫu nhiên tìm maximum-cardinality matching trên đồ thị đơn vô hướng trong thời gian từ (n+m)^(1+o(1)), xác suất thành công ≥2/3; có mở rộng yếu tố bậc cho trước.",
+    "application": "Phân công công việc, liên kết quan sát cảm biến, ghép cặp định danh và GIS logistics; so sánh thuật toán Blossom, kiểm tra tính cực đại."
+  },
+  "preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf": {
+    "title": "Tiết kiệm lũy thừa logarit tường minh cho DFT chính xác",
+    "summary": "Tuyên bố thuật toán DFT chiều dài n với O(n(log n)^(1−δ)), δ=10⁻¹³, trong mô hình số học phức chính xác và có sẵn căn đơn vị.",
+    "application": "Không suy ra mức tăng tốc thực dụng từ δ rất nhỏ; dùng benchmark FFTW/NumPy trên ảnh raster và ASR."
+  },
+  "preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf": {
+    "title": "Trộn đa thức của chuỗi chuyển cạnh với mọi dãy bậc đồ thị",
+    "summary": "Tuyên bố chuỗi Markov lazy edge-switch cho đồ thị đơn vô hướng có thời gian trộn O(n⁸); có thuật toán lấy mẫu chính xác đều với thời gian bit kỳ vọng đa thức.",
+    "application": "Sinh mạng đường/cảm biến ngẫu nhiên có dãy bậc cố định, kiểm định đồ thị GNN, đánh giá mô hình mạng rủi ro."
+  },
+  "preprints/Unconditional-time-lower-bounds-for-Weisfeiler-Leman-equivalence-September-25-2026/paper.pdf": {
+    "title": "Cận dưới thời gian vô điều kiện cho tương đương Weisfeiler–Leman",
+    "summary": "Tuyên bố cận n^Ω(k) với k đủ lớn cố định cho các mô hình tuần tự ma trận kề nêu trong bài.",
+    "application": "Đánh giá giới hạn biểu đạt và chi phí của GNN dựa trên WL; thử đồ thị không đẳng cấu nhưng khó phân biệt, không suy rộng sang mọi GNN."
+  },
+  "preprints/Subpolynomial-query-complexity-for-well-conditioned-log-concave-sampling-September-26-2026/article.pdf": {
+    "title": "Độ phức tạp truy vấn dưới đa thức cho lấy mẫu log-lõm điều kiện tốt",
+    "summary": "Với thế năng C², minimizer đã biết và I ⪯ Hessian ⪯ 2I, bản thảo tuyên bố số truy vấn giá trị/gradient ≤ Cε d^ε để khoảng cách TV ≤1/10. Chi phí tính toán giữa truy vấn không bị giới hạn.",
+    "application": "Thử lấy mẫu hậu nghiệm không gian, mô phỏng rủi ro và bất định AI; đo tổng thời gian, không chỉ số truy vấn."
+  },
+  "preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026/Deterministic-Polynomial-Factorization-over-Prime-Fields.pdf": {
+    "title": "Phân tích đa thức tất định trên trường nguyên tố",
+    "summary": "Tuyên bố thuật toán tất định phân tích đầy đủ đa thức khác không bậc n trên Fₚ, độ phức tạp bit đa thức theo (n+1)log p; không cần oracle phân tích số nguyên hoặc GRH.",
+    "application": "Tối ưu thư viện đại số modular, kiểm tra mã sửa lỗi và giao thức; phân tích đa thức trên Fₚ không phải phân tích số nguyên RSA."
+  },
+  "preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/paper.pdf": {
+    "title": "Đồ thị Ramanujan không hai phía tất định với mọi bậc cố định",
+    "summary": "Tuyên bố thuật toán tạo đồ thị đơn d-regular không hai phía cho d cố định ≥3 và mọi n chẵn đủ lớn, phổ riêng không tầm thường trong khoảng ±2√(d−1).",
+    "application": "Thử mạng truyền tin/cảm biến và đồ thị thưa cho GNN, đo mixing/latency và độ chịu lỗi."
+  },
+  "preprints/Sharp-One-Third-Stability-of-Brenier-Maps-September-25-2026/article.pdf": {
+    "title": "Ổn định một phần ba sắc của ánh xạ Brenier",
+    "summary": "Tuyên bố cận Hölder với số mũ 1/3 theo khoảng cách W₂ cho ánh xạ vận chuyển tối ưu toàn phương, nguồn đều trên vật thể lồi compact; số mũ sắc.",
+    "application": "GIS 4D: đăng ký trường mật độ, đồng hóa dữ liệu và vận chuyển tối ưu cho dịch chuyển dân cư/raster; đo sai lệch khi nhiễu đầu vào."
+  }
+}

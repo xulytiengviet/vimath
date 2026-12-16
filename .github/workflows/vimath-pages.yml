@@ -1,0 +1,60 @@
+name: ViMath · kiểm tra nguồn và xuất bản Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'vimath-*'
+      - 'vimath.css'
+      - 'vimath.js'
+      - 'scripts/build-vimath.cjs'
+      - '.github/workflows/vimath-pages.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: vimath-pages
+  cancel-in-progress: false
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /index.html
+            /vimath.css
+            /vimath.js
+            /vimath-parser.js
+            /vimath-editorial.json
+            /vimath-source.json
+            /LICENSE
+            /scripts/build-vimath.cjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Kiểm tra cú pháp
+        run: |
+          node --check vimath-parser.js
+          node --check vimath.js
+      - name: Đọc nguồn theo commit và kiểm tra danh mục
+        run: node scripts/build-vimath.cjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: catalogue
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

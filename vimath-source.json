@@ -1,0 +1,10 @@
+{
+  "source": "openai/math",
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "checkedAt": "2026-12-16T02:22:37.257Z",
+  "publishedAt": "2026-12-15T07:46:08Z",
+  "manuscripts": 752,
+  "families": 380,
+  "subjects": 17,
+  "curated": 46
+}
