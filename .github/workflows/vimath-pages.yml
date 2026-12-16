@@ -44,6 +44,12 @@ jobs:
           node --check vimath.js
       - name: Đọc nguồn theo commit và kiểm tra danh mục
         run: node scripts/build-vimath.cjs
+      - name: Lưu gói website kiểm nghiệm
+        uses: actions/upload-artifact@v4
+        with:
+          name: vimath-site-review
+          path: _site
+          retention-days: 14
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

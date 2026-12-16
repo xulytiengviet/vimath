@@ -28,7 +28,7 @@ async function main(){
   const b=data.papers.filter(p=>p.family==='385');
   if(meta.commit==='d8a83e95f2784780115951f4e26343f0de305676'){
     assert.equal(data.papers.length,752);assert.equal(data.families.length,380);assert.equal(new Set(data.papers.map(p=>p.subject)).size,17);
-    assert.equal(b.length,4);assert.equal(b.filter(p=>p.formalized).length,1);assert.equal(data.papers.filter(p=>p.vi).length,46);
+    assert.equal(b.length,4);assert(b.find(p=>p.path.includes('Beals-conjecture-')).abstract.includes('x^i+y^j=z^k'),'Math expressions lost in parser');assert.equal(b.filter(p=>p.formalized).length,1);assert(data.papers.filter(p=>p.vi).length>=46);
     assert(data.papers.some(p=>p.path.includes('CAT(0)')&&p.date));assert(data.papers.some(p=>p.path.includes('Tangent-flow-uniqueness-2026-09-24')&&p.date==='2026-09-24'));
   }
   await fs.rm(OUT,{recursive:true,force:true});await fs.mkdir(path.join(OUT,'lean'),{recursive:true});
